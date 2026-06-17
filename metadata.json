@@ -1,0 +1,6 @@
+{
+  "name": "LiveNote",
+  "description": "A student aid live note-taking and voice recording recorder app configured for English and Sinhala with Gemini AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
